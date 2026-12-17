@@ -1,0 +1,4 @@
+# MEGA CONTENT STUDIO NEO - development / CI dependencies.
+#     pip install -r requirements-dev.txt
+-r requirements.txt
+pytest>=8.0

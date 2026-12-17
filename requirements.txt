@@ -1,0 +1,9 @@
+# MEGA CONTENT STUDIO NEO - core runtime dependencies.
+# Imported unconditionally by core.py; install with:
+#     pip install -r requirements.txt
+# System requirements (not pip): Python 3, ffmpeg and ffprobe on PATH,
+# plus the NANOGPT_API_KEY environment variable at runtime.
+
+requests>=2.31          # HTTP client for the NanoGPT API (text, TTS, models)
+numpy>=1.24             # Audio buffers, loudness analysis and waveform mixing
+faster-whisper>=1.0     # Local speech-to-text for automatic word-level captions

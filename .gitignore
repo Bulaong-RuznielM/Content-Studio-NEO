@@ -1,0 +1,54 @@
+# ============================================================================
+# MEGA CONTENT STUDIO NEO - .gitignore
+# ============================================================================
+
+# ---- Python caches, bytecode & build output --------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# ---- Secrets & local configuration -----------------------------------------
+.env
+.env.*
+!.env.example
+neo_config.json
+
+# ---- Runtime temp files & OS junk ------------------------------------------
+*.ass
+temp_audio_*.wav
+temp_tts_*.wav
+temp_orig_*.wav
+analysis_tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# ---- Runtime / local user data ---------------------------------------------
+# Projects are generated per video at runtime; keep only the folder placeholder.
+projects/*
+!projects/.gitkeep
+
+# Saved presets are local; keep only the folder placeholder.
+presets/*
+!presets/.gitkeep
+
+# All bundled media under data/ stays on disk but is never committed
+# (copyright + repository bloat). Only the placeholder and its README are tracked.
+# Nested folders (data/music, data/sfx, ...) remain ignored as a whole.
+data/**
+!data/.gitkeep
+!data/README.md
+
+# ---- Defensive: legacy folders & backups -----------------------------------
+OLD PROGRAM FILES/
+_split/
+_audit/
+*.bak

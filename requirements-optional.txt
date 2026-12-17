@@ -1,0 +1,9 @@
+# MEGA CONTENT STUDIO NEO - optional feature dependencies.
+# The app runs without these and degrades gracefully; install the ones you need:
+#     pip install -r requirements-optional.txt
+
+pypdf>=4.0              # Read PDF handouts/scripts as project context
+playwright>=1.40        # Headless Firefox web search (after install: playwright install firefox)
+pyttsx3>=2.90           # Offline TTS fallback when edge-tts is unavailable
+edge-tts>=6.1           # AI voiceover; also provides the `edge-tts` CLI on PATH
+opencv-python>=4.8      # Optional face tracking (YuNet/Haar); auto-reframe is skipped without it

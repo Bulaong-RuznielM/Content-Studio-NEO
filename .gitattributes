@@ -1,0 +1,17 @@
+# Normalise text files to LF in the repository on every platform.
+* text=auto eol=lf
+
+# Media/binary assets (not committed, but guard if added later).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.mp3 binary
+*.wav binary
+*.m4a binary
+*.flac binary
+*.onnx binary
